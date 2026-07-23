@@ -5,10 +5,7 @@ Official implementation of **"GLCSNet: Global-Local Calibration Spatiotemporal N
 ## Dataset
 
 - FDST
-- HT21
 - Mall
-- UCSD
-- DroneCrowd
 
 Please download the datasets from their official sources and preprocess them to generate ground-truth density maps before training.
 
