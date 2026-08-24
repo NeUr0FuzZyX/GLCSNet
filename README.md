@@ -1,4 +1,4 @@
-# GLCSNet
+# GLSC
 
 Official implementation of **"GLCSNet: Global-Local Calibration Spatiotemporal Network for Video Crowd Counting"**.
 
