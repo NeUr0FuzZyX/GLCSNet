@@ -1,0 +1,9 @@
+torch>=2.4
+torchvision
+timm>=0.9
+einops
+numpy
+opencv-python
+h5py
+Pillow
+scipy
