@@ -8,6 +8,14 @@ Official implementation of **"Global-Local Spatiotemporal Calibration Network fo
 - Canteen: [BaiduNetDisk](https://pan.baidu.com/s/18XtesjJTBolXMwHZFoazVw?pwd=yi7b) (pwd: yi7b)
 - Classroom: [BaiduNetDisk](https://pan.baidu.com/s/1ZbD3aLNuu7syw86a7UQe-g?pwd=z3q8) (pwd: z3q8)
 
+## Model Weights
+
+The model checkpoint for GLSC on the FDST dataset is available below.
+
+- **File:** `FDST_weight.pth`
+- **Download:** [Baidu Netdisk](https://pan.baidu.com/s/1Dk3YWRRzsvhdCqrE9yPclA?pwd=k2p7)
+
+
 ## Install dependencies
 
 ```bash
