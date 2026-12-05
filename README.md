@@ -1,6 +1,6 @@
-# GLSCNet
+# GLSC
 
-Official implementation of **"Global-Local Spatiotemporal Calibration Network for Video Crowd Counting" (GLSCNet)**.
+Official implementation of **"Global-Local Spatiotemporal Calibration Network for Video Crowd Counting" (GLSC)**.
 
 ## Dataset
 
